@@ -1,0 +1,125 @@
+{
+  "flights": [
+    {
+      "id": 1,
+      "flightNumber": "SP101",
+      "origin": "Muscat",
+      "destination": "Dubai",
+      "date": "2026-06-10",
+      "departureTime": "06:00",
+      "arrivalTime": "07:30",
+      "duration": "1h 30m",
+      "price": 85,
+      "seatsAvailable": 42,
+      "class": "Economy"
+    },
+    {
+      "id": 2,
+      "flightNumber": "SP102",
+      "origin": "Muscat",
+      "destination": "Dubai",
+      "date": "2026-06-10",
+      "departureTime": "14:00",
+      "arrivalTime": "15:30",
+      "duration": "1h 30m",
+      "price": 150,
+      "seatsAvailable": 18,
+      "class": "Business"
+    },
+    {
+      "id": 3,
+      "flightNumber": "SP201",
+      "origin": "Muscat",
+      "destination": "London",
+      "date": "2026-06-11",
+      "departureTime": "23:00",
+      "arrivalTime": "06:30",
+      "duration": "7h 30m",
+      "price": 420,
+      "seatsAvailable": 5,
+      "class": "Economy"
+    },
+    {
+      "id": 4,
+      "flightNumber": "SP202",
+      "origin": "Muscat",
+      "destination": "London",
+      "date": "2026-06-11",
+      "departureTime": "10:00",
+      "arrivalTime": "17:00",
+      "duration": "7h 00m",
+      "price": 890,
+      "seatsAvailable": 0,
+      "class": "First"
+    },
+    {
+      "id": 5,
+      "flightNumber": "SP301",
+      "origin": "Dubai",
+      "destination": "Cairo",
+      "date": "2026-06-12",
+      "departureTime": "08:30",
+      "arrivalTime": "10:45",
+      "duration": "2h 15m",
+      "price": 110,
+      "seatsAvailable": 30,
+      "class": "Economy"
+    },
+    {
+      "id": 6,
+      "flightNumber": "SP302",
+      "origin": "Dubai",
+      "destination": "Cairo",
+      "date": "2026-06-12",
+      "departureTime": "19:00",
+      "arrivalTime": "21:15",
+      "duration": "2h 15m",
+      "price": 210,
+      "seatsAvailable": 12,
+      "class": "Business"
+    },
+    {
+      "id": 7,
+      "flightNumber": "SP401",
+      "origin": "London",
+      "destination": "Muscat",
+      "date": "2026-06-13",
+      "departureTime": "09:00",
+      "arrivalTime": "19:30",
+      "duration": "7h 30m",
+      "price": 400,
+      "seatsAvailable": 55,
+      "class": "Economy"
+    },
+    {
+      "id": 8,
+      "flightNumber": "SP402",
+      "origin": "Cairo",
+      "destination": "Dubai",
+      "date": "2026-06-13",
+      "departureTime": "11:00",
+      "arrivalTime": "13:20",
+      "duration": "2h 20m",
+      "price": 105,
+      "seatsAvailable": 0,
+      "class": "Economy"
+    }
+  ],
+
+  "destinations": [
+    { "city": "Dubai", "country": "UAE", "flag": "🇦🇪", "priceFrom": 85 },
+    { "city": "London", "country": "UK", "flag": "🇬🇧", "priceFrom": 420 },
+    { "city": "Cairo", "country": "Egypt", "flag": "🇪🇬", "priceFrom": 105 },
+    { "city": "Istanbul", "country": "Turkey", "flag": "🇹🇷", "priceFrom": 195 },
+    { "city": "Paris", "country": "France", "flag": "🇫🇷", "priceFrom": 510 },
+    { "city": "Bangkok", "country": "Thailand", "flag": "🇹🇭", "priceFrom": 340 }
+  ],
+
+  "airline_info": {
+    "name": "SkyPath Airlines",
+    "iata": "SP",
+    "hub": "Muscat International Airport",
+    "phone": "+968 2410 0000",
+    "email": "support@skypath.com"
+  }
+}

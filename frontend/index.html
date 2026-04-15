@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SkyPath</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/dark.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!--Navbar-->
+    <div id="navbar"></div>
+
+    <!--Hero -->
+    <section class="hero text-white text-center d-flex align-items-center">
+      <div class="overlay"></div>
+      <div class="container content">
+        <h1>The Sky is Not the Limit</h1>
+        <a href="./flights.html" class="btn mt-3">Search Flights</a>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="container my-5">
+      <h2 class="text-center mb-4">Why Fly With Us</h2>
+
+      <div class="row text-center">
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow-sm">
+            <div class="mb-3 fs-1"><i class="fa-solid fa-clock"></i></div>
+            <h5>On-Time Performance</h5>
+            <p>We ensure flights depart and arrive on time.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow-sm">
+            <div class="mb-3 fs-1"><i class="fa-solid fa-chair"></i></div>
+            <h5>Comfort</h5>
+            <p>Enjoy comfortable seats and premium service.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow-sm">
+            <div class="mb-3 fs-1"><i class="fa-solid fa-dollar-sign"></i></div>
+            <h5>Affordable Fares</h5>
+            <p>Best prices for all destinations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations -->
+    <section class="container my-5">
+      <h2 class="text-center mb-4">Popular Destinations</h2>
+
+      <div class="row justify-content-center" id="destinations"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center p-3 mt-5">
+      SkyPath Airlines © 2026
+      <div class="social">
+        <i class="fa-brands fa-facebook fa-lg"></i>
+        <i class="fa-brands fa-linkedin fa-lg"></i>
+        <i class="fa-brands fa-telegram fa-lg"></i>
+        <i class="fa-brands fa-square-instagram fa-lg"></i>
+      </div>
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="js/dark.js"></script>
+  </body>
+</html>

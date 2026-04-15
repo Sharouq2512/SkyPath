@@ -1,0 +1,84 @@
+:root {
+  --black: #121212;
+  --white: #ffffff;
+  --hover: rgb(19, 152, 161);
+}
+
+/* Dark Mode*/
+body.dark {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+/* Navbar */
+body.dark .navbar {
+  background-color: #1e1e1e !important;
+}
+/* Title*/
+body.dark .hero h1 {
+  color: var(--black);
+}
+
+/* btn*/
+body.dark .hero .btn {
+  background-color: var(--black);
+  color: var(--white);
+  border: none;
+}
+
+body.dark .hero .btn:hover {
+  background-color: #333;
+  color: var(--white);
+}
+/* Cards */
+body.dark .card {
+  background-color: #1e1e1e;
+  color: var(--white);
+  border: 1px solid #333;
+}
+
+/* Inputs */
+body.dark input,
+body.dark select {
+  background-color: #2a2a2a;
+  color: var(--white);
+  border: 1px solid #444;
+}
+
+body.dark input::placeholder {
+  color: #aaa;
+}
+
+/* Buttons */
+body.dark .btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+/* Links */
+body.dark a {
+  color: #66b2ff;
+}
+
+/* Hero Section */
+body.dark .hero {
+  background-color: var(--black);
+}
+
+/* Footer */
+body.dark footer {
+  background-color: #1e1e1e;
+  color: #ccc;
+}
+
+/* Flight box / form */
+body.dark .form-box {
+  background-color: #1e1e1e;
+  color: var(--white);
+}
+
+/* Alerts */
+body.dark .alert {
+  background-color: #2a2a2a;
+  color: #ff6b6b;
+}

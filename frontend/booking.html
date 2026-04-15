@@ -1,0 +1,126 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Booking</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/dark.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div id="navbar"></div>
+
+    <div class="container mt-5 pt-5">
+      <div id="bookingSection">
+        <div class="row">
+          <!-- FORM -->
+          <div class="col-md-8">
+            <div class="card p-4 shadow-sm">
+              <h4>Passenger Details</h4>
+
+              <form id="bookingForm">
+                <div class="row">
+                  <div class="col">
+                    <label>First Name</label>
+                    <input class="form-control" id="firstName" />
+                    <small class="text-danger" id="firstNameError"></small>
+                  </div>
+
+                  <div class="col">
+                    <label>Last Name</label>
+                    <input class="form-control" id="lastName" />
+                    <small class="text-danger" id="lastNameError"></small>
+                  </div>
+                </div>
+
+                <br />
+
+                <label>Email</label>
+                <input class="form-control" id="email" />
+                <small class="text-danger" id="emailError"></small>
+
+                <br />
+
+                <label>Phone</label>
+                <input class="form-control" id="phone" />
+                <small class="text-danger" id="phoneError"></small>
+
+                <br />
+
+                <label>Passport Number</label>
+                <input class="form-control" id="passport" />
+                <small class="text-danger" id="passportError"></small>
+
+                <br />
+
+                <label>Nationality</label>
+                <select class="form-control" id="nationality">
+                  <option value="">Select</option>
+                  <option>Oman</option>
+                  <option>UAE</option>
+                  <option>UK</option>
+                  <option>Egypt</option>
+                </select>
+                <small class="text-danger" id="nationalityError"></small>
+
+                <br />
+
+                <label>Date of Birth</label>
+                <input type="date" class="form-control" id="dob" />
+                <small class="text-danger" id="dobError"></small>
+
+                <br />
+
+                <label>Seat Class</label>
+                <select class="form-control" id="seatClass">
+                  <option value="">Select</option>
+                  <option>Economy</option>
+                  <option>Business</option>
+                  <option>First</option>
+                </select>
+                <small class="text-danger" id="classError"></small>
+
+                <br />
+
+                <label>Passengers</label>
+                <input
+                  type="number"
+                  class="form-control"
+                  id="passengers"
+                  min="1"
+                />
+                <small class="text-danger" id="passengersError"></small>
+
+                <br />
+
+                <button class="btn btn-primary w-100">Confirm Booking</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- SIDEBAR -->
+          <div class="col-md-4">
+            <div class="card p-4 shadow-sm">
+              <h5 class="text-center p-4">Flight Summary</h5>
+              <div id="flightSummary" class="pt-4"></div>
+
+              <hr />
+
+              <h4 class="text-center">Total Price</h4>
+              <h5 class="text-center" id="totalPrice">0 OMR</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONFIRMATION -->
+      <div id="confirmation"></div>
+    </div>
+    <script src="js/dark.js"></script>
+    <script src="js/booking.js"></script>
+  </body>
+</html>

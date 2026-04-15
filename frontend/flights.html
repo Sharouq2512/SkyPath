@@ -1,0 +1,118 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Flights</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/dark.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!--Navbar-->
+    <div id="navbar"></div>
+    <div
+      class="container d-flex justify-content-center align-items-center min-vh-100"
+    >
+      <div class="form-box">
+        <h2 class="text-center mb-4">Search Flights</h2>
+
+        <div id="errorMsg" class="alert alert-danger d-none"></div>
+
+        <!-- FORM -->
+        <form id="searchForm">
+          <div class="form-row">
+            <label>Origin:</label>
+            <select id="origin" class="form-control">
+              <option value="" disabled selected>Select</option>
+              <option>Cairo</option>
+              <option>Muscat</option>
+              <option>Dubai</option>
+              <option>London</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label>Destination:</label>
+            <select id="destination" class="form-control">
+              <option value="" disabled selected>Select</option>
+              <option>Muscat</option>
+              <option>Dubai</option>
+              <option>Cairo</option>
+              <option>London</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label>Date:</label>
+            <input type="date" id="date" class="form-control" />
+          </div>
+
+          <div class="form-row">
+            <label>Passengers:</label>
+            <input
+              type="number"
+              id="passengers"
+              min="1"
+              max="9"
+              class="form-control"
+            />
+          </div>
+
+          <div class="form-row">
+            <label>Trip:</label>
+            <div>
+              <input type="radio" name="tripType" checked /> One Way
+              <input type="radio" name="tripType" class="ms-2" /> Return
+            </div>
+          </div>
+
+          <button class="btn btn-primary w-100 mt-3">Search</button>
+        </form>
+
+        <hr />
+
+        <!-- FILTER SECTION -->
+        <h5 class="mb-3">Filter</h5>
+
+        <div class="filters-row">
+          <!-- Price -->
+          <div class="filter-item">
+            <label>Price:</label>
+            <input type="number" id="minPrice" placeholder="Min" />
+            <input type="number" id="maxPrice" placeholder="Max" />
+          </div>
+
+          <!-- Sort -->
+          <div class="filter-item">
+            <label>Sort:</label>
+            <select id="sort">
+              <option value="">None</option>
+              <option value="low">↑</option>
+              <option value="high">↓</option>
+              <option value="duration">Time</option>
+            </select>
+          </div>
+
+          <!-- Class -->
+          <div class="filter-item">
+            <label>Class:</label>
+            <select id="classFilter">
+              <option value="">All</option>
+              <option>Economy</option>
+              <option>Business</option>
+              <option>First</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="flights" class="mt-4"></div>
+      </div>
+    </div>
+    <script src="js/dark.js"></script>
+    <script src="js/flights.js"></script>
+  </body>
+</html>
